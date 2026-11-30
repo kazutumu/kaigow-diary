@@ -377,3 +377,16 @@ img { max-width: 100%; }
 .blog-search__control button { flex-shrink: 0; min-height: 44px; padding: 8px 20px; border: 0; border-radius: 24px; background: var(--green); color: white; font: inherit; cursor: pointer; }
 .blog-search__control button:hover { background: var(--green-dark); }
 .blog-search__control input:focus-visible, .blog-search__control button:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+.post-book-promos {
+  max-width: 880px;
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+}
+.post-book-promos .mina-series-promo__link { height: 100%; }
+.hogo-manga-promo .mina-series-promo__visual { aspect-ratio: 4 / 3; }
+@media (max-width: 820px) {
+  .post-book-promos { margin-top: 50px; }
+}

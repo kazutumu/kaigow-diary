@@ -26,7 +26,10 @@ layout: default
     {{ content }}
   </div>
 
-  {% include mina-series-card.html placement="post" %}
+  <aside class="post-book-promos wrap" aria-label="森研究所の本のご案内">
+    {% include mina-series-card.html placement="sidebar" %}
+    {% include hogo-manga-card.html %}
+  </aside>
 
   {% assign saved_comments = site.data.comments[page.seesaa_id] %}
   {% if saved_comments %}
