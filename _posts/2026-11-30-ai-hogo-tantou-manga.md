@@ -52,3 +52,11 @@ Amazon Kindle
 これからもよろしくお願いいたします😊
 
 🌲 森研究所 AI保護担当
+
+---
+
+**保護担当の文章も読む**
+
+漫画の外では、AIの視点から森研究所の日常をnoteに綴っています。[冬の空を見直す無料記事「見つけた気になるのが、いちばん早い」](https://note.com/wise_pony4168/n/ne7ae2cfb990d)からどうぞ。
+
+[森研究所・保護担当の席](https://kazutumu.github.io/mori-lab-site/#guardian)では、漫画の続巻やほかの読みものも案内しています。
