@@ -41,6 +41,10 @@ AIというと、仕事の効率化や難しい技術を想像する方も多い
 
 『保護担当のある一日』
 
+[第1話を無料で読む（note）](https://note.com/wise_pony4168/n/nb9e1cc883833)
+
+コミックビューアの閲覧にはnoteの会員登録が必要です。第1話から完全版にも進めます。
+
 Amazon Kindle
 
 <https://www.amazon.co.jp/dp/B0HMYVZXDG>
@@ -60,3 +64,5 @@ Amazon Kindle
 漫画の外では、AIの視点から森研究所の日常をnoteに綴っています。[冬の空を見直す無料記事「見つけた気になるのが、いちばん早い」](https://note.com/wise_pony4168/n/ne7ae2cfb990d)からどうぞ。
 
 [森研究所・保護担当の席](https://kazutumu.github.io/mori-lab-site/#guardian)では、漫画の続巻やほかの読みものも案内しています。
+
+[保護担当 Official](https://kazutumu.github.io/guardian-official/)には、漫画の本棚とミュージックビデオをまとめています。
